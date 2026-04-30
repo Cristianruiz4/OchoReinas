@@ -1,0 +1,89 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #2c3e50, #4ca1af);
+    color: white;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+}
+
+h2 {
+    margin-bottom: 20px;
+}
+
+/* TABLERO */
+table {
+    border-collapse: collapse;
+    margin: auto;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+td {
+    width: 65px;
+    height: 65px;
+    font-size: 40px;
+    text-align: center;
+    vertical-align: middle;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+/* COLORES TABLERO */
+:root {
+  --color-celda1: #f0d9b5;
+  --color-celda2: #b58863;
+}
+
+tr:nth-child(even) td:nth-child(even),
+tr:nth-child(odd) td:nth-child(odd) {
+  background-color: var(--color-celda1);
+}
+
+tr:nth-child(odd) td:nth-child(even),
+tr:nth-child(even) td:nth-child(odd) {
+  background-color: var(--color-celda2);
+}
+
+/* HOVER CRUZ */
+.hover {
+    background-color: rgba(255, 0, 0, 0.7) !important;
+}
+
+/* BLOQUEADAS */
+.bloqueada {
+    background-color: rgba(255, 0, 0, 0.3) !important;
+    pointer-events: none;
+}
+
+/* CONTROLES */
+select, input[type="color"], button {
+    margin: 8px;
+    padding: 8px 12px;
+    border-radius: 8px;
+    border: none;
+    font-size: 14px;
+}
+
+/* BOTONES */
+button {
+    background: #3498db;
+    color: white;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #2980b9;
+    transform: scale(1.05);
+}
+
+/* PANEL */
+.controls {
+    background: rgba(255,255,255,0.1);
+    padding: 15px;
+    border-radius: 12px;
+    display: inline-block;
+    margin-top: 15px;
+}
